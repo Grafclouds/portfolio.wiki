@@ -1,13 +1,18 @@
 ## 🌟Graf Clouds Portfolio
-**Graf-Clouds** is an Engineering Company, making IT operations simple on Cloud with Lifting and Shifting projects Site Reliability, DevOps & SecOps for **6 years**.
+**Graf-Clouds** is an IT Engineering Company, making IT operations simple for **6 years**...
+
+📱On Call Phones: 
+ * `+90 542 785 2900` [Turkey, Sales]
+ * `+90 541 831 9252` [Turkey, Technical]
+ * `+49 176 23703301` [Europe, Technical]
+ 
+Please do not hesitate to contact us. Fill the [contact](https://goo.gl/forms/WNw97mYx4fRonjQl1) form or email: `info@grafclouds.com`
 
 ---
 🚀 **[What We Do?](#what-we-do)**
-  * **[Cloud Operations](#️-cloud-consultancy-aws-azure-google-cloud-vmware-cloud-rackspace-blueocean-ovh)**
-    * [Cloud Consultancy](#️-cloud-consultancy-aws-azure-google-cloud-vmware-cloud-rackspace-blueocean-ovh)
-    * [Serverless, Docker / Kubernetes / Swarm](#cloud-serverless-docker--kubernetes--swarm)
-    * [Site Reliability Engineering](#circus_tent-site-reliability-engineering)
+  * **[Cloud's](#️-cloud-consultancy-aws-azure-google-cloud-vmware-cloud-vmc-rackspace-blueocean-ovh)**
   * **[DevOps](#octocat-devops)**
+  * **[Site Reliability Engineering](#circus_tent-site-reliability-engineering)**
   * **[SecOps & Cyber Security](#secops--cyber-security)**
   * **[Training](Trainings.md)**
     * [Amazon Web Services Solutions Associate](Trainings.md#amazon-web-services-solutions-associate)
@@ -19,24 +24,27 @@
 
 :octocat: **[Organization & Resumes](#octocat-organization--resumes)**
   
-📋 **[References](#-references)**
+📋 **[References](#-some-references)**
 
 Our References and Completed Projects
 
-🗿 **[Partners](#-partners)**
+🗿 **[Partners](#-technology-partners)**
 
 Our Partners
    
 
 ## What We Do?
-#### ☁️ Cloud Consultancy _(AWS, Azure, Google Cloud, Vmware Cloud, RackSpace, BlueOcean, OVH)_
+#### ☁️ Cloud Consultancy _(AWS, Azure, Google Cloud, VMware Cloud (VMC), RackSpace, BlueOcean, OVH)_
 Are you ready to relocate to the cloud without pain and pay less? 
-* **Lift & Shift to the Cloud**
+* **Cloud Lift & Shift (Amazon Web Services, Azure, Google Cloud)**
+    * Design Cloud Infrastructure (Hybrid + With Different Vendors)
     * Cloud Modeling (IaaS, PaaS, SaaS)
     * Migrate Legacy Applications / Infrastructure to Cloud
-    * Manage Cloud Components, Virtual Networks
+    * Build Cloud Networks, Virtual Networks (VPC, Elastic IP, ALB, ELB)
+    * Build Site-to-Site VPN, IP Design, BGP Anouncements
+    * Build Cloud Storage Area (S3, EBS, Azure Blob, EFS), Storage Gateways
     * Backup to Cloud, Disaster Recovery, Avalibity Zones, FailOver Sites
-* **Cloud Optimisation**
+* **Cloud Optimisations**
     * Traffic and Campain Management, AutoScale, Capacity Management
     * Performance Analysis, Shrink to Grow
     * Convert On-demand to Reserved Instances, Forecast Follow
@@ -45,34 +53,72 @@ Are you ready to relocate to the cloud without pain and pay less?
 * **Cloud Automation**
     * Infrastructure as a Code (GitOps)
     * Cloud Automation with Ansible, Chef, Saltstack, Terraform
-    * Auto Scale, Auto Destroy, Auto Deploy
+    * Auto Scale (Scheduled, With Load), Auto Destroy (Cost Reduce), Auto Deploy
+    * Auto Recover (Failure Detection, Auto Restart)
+* **Cloud Monitoring (Uptrends & VictorOps)**
+    * Monitor Infrastructure 7/24 with Cloud Tools
+    * On Call Management with Bots
+    * Collobration with Slack, Skype, Jira
 * **Cloud Security**
     * Hiding the Cloud (Akamai, CloudFlare)
     * Security Rules Checks, BPA
     * Traffic Separation with Content Distribution (CDN)
     * GeoLocation Restrictions (GRPR Compliances)
-    * Advanced Securing with WAF 
+    * Advanced Securing with Cloud WAF
+    * Certificate Management, SSL Offload on Load Balancers
     * DOS Protection
+---
+
+#### :octocat: Devops
+Automation = Power, we are ready to automate all your IT Processes!
+* **Serverless _(Docker / Kubernetes / Swarm)_**
+    * Hosted Kubernetes / Swarm (Deploy your apps to our Kubernetes / Swarm Clusters)
+    * Kubernetes on AWS, Azure, Google Cloud
+    * Ingress Traffic Management
+    * POD / Node / Deployment Management
+    * Persist Data Management
+    * Kubernetes Monitoring and Logging
+    * Convert Legacy Aplications to Micro Services
+    * Container Based Deployment
+    * Create Helm Charts
+    * DTR, EKS Management
+* **Repository Management**
+    * GitHub (Git Flow, Integration with DevOps Tools, Github Actions)
+    * Bitbucket
+    * TFS (Integration with Azure Devops)
+* **CI/CD & Pipelines**
+    * Jenkins (Jenkins as a Service, Pipeline Design, Integrations)
+    * Azure DevOps Tools (Manage Azure TFS and Azure Deployments)
+    * Xebia (XlRelease, XlDeploy)
+    * Atlassian Bamboo
+    * Automatic Deployments
+* **SDLC**
+    * SonarQube Analysis (Code Quality Scan)
+    * Artifactory Management (Jfrog)
+    * Code Coverity
+    * Tinfoil (DAST Scans)
+    * Load Test / Unit Test
+    * Selenium Tests
+* **Automation**
+    * UC4, Automic
+    * HP Operation Orchestration
+    * ARA
+    * HP SA
+* **Transition & Portfolio Management**
+    * Atlassian Jira
+    * Trello
+    * Rally
+    * HP PPM
+    * Confluence
+    * Slack
+---
+#### :circus_tent: Site Reliability Engineering
 * **Virtualization & Data Stores _(Vmware ESX, Hyper-V, Xen, Proxmox)_**
     * Deploy Hybrid Cloud (OnPrem-Public)
     * Design & Deploy Virtual Infrastructure, Datastores
     * Health Check to Hypervisors
     * Disaster Recovery (DR to Onperm, DR to Cloud)
     * Data Replication with EMC Products, Recovery Point, Site Recovery Manager
-
-#### :cloud: Serverless _(Docker / Kubernetes / Swarm)_
-* Hosted Kubernetes / Swarm (Deploy your apps to our Kubernetes / Swarm Clusters)
-* Kubernetes on AWS, Azure, Google Cloud
-* Ingress Traffic Management
-* POD / Node / Deployment Management
-* Persist Data Management
-* Kubernetes Monitoring and Logging
-* Convert Legacy Aplications to Micro Services
-* Container Based Deployment
-* Create Helm Charts
-* DTR, EKS Management
-
-#### :circus_tent: Site Reliability Engineering
 * **Microsoft Servers**
     * Active Directory (BPA, Upgrade, Troubleshoot, GPO)
     * Messaging Collaborations (Exchange, Office 365)
@@ -93,36 +139,6 @@ Are you ready to relocate to the cloud without pain and pay less?
     * HDFS, HDF, Kafka, Spark, Storm, MapReduce, Hive
     * ELK Stack
     * AWS EMR
----
-
-#### :octocat: Devops
-* **Repository Management**
-    * GitHub
-    * Bitbucket
-    * TFS
-* **CI/CD & Pipelines**
-    * Jenkins (Jenkins as a Service, Pipeline Design, Integrations)
-    * Azure DevOps Tools (Manage Azure TFS and Azure Deployments)
-    * Xebia (XlRelease, XlDeploy)
-    * Atlassian Bamboo
-* **SDLC**
-    * SonarQube (Code Quality Scan)
-    * Artifactory (Jfrog)
-    * Code Coverity
-    * Tinfoil (DAST Scans)
-    * Load Test
-* **Automation**
-    * UC4, Automic
-    * HP Operation Orchestration
-    * ARA
-    * HP SA
-* **Transition & Portfolio Management**
-    * Atlassian Jira
-    * Trello
-    * Rally
-    * HP PPM
-    * Confluence
-    * Slack
 ---
 
 #### 🔑SecOps & Cyber Security
@@ -156,29 +172,38 @@ Are you ready to relocate to the cloud without pain and pay less?
 * Best Practice Analysis
 ---
 
-
 #### :octocat: Organization & Resumes
 - [x] [Ali Ozan Tunc (Dubai)](Resumes): `Founder & General Manager`
-- [x] [Serdar Sarioglu (TR - EU)](Resumes/Serdar-Sarioglu.md): `Senior Site Reliability Engineer, Security Expert`
-- [x] [Canberk Aslan (TR)](Resumes/Canberk-Aslan.md): `Site Reliability Engineer, DevOps Expert`
-- [x] [Fatih Sarioglu (TR)](Resumes/Fatih-Sarioglu.md): `Junior Cloud Expert`
-- [x] [Ishak Arslan (TR)](Resumes): `SecOps Expert`
-- [x] [Murat Tanirkan (DE)](Resumes): `Cloud Engineer (AWS)`
+- [x] [Omer Telli (Turkey)](Resumes): `Co-Founder & Country Manager`
+- [x] [Serdar Sarioglu (Turkey & Germany)](Resumes/Serdar-Sarioglu.md): `Senior Site Reliability Engineer, Security Expert, Architect`
+- [x] [Canberk Aslan (Turkey)](Resumes/Canberk-Aslan.md): `Senior DevOps Expert, Design & L2 Support`
+- [x] [Fatih Sarioglu (Turkey)](Resumes/Fatih-Sarioglu.md): `Junior Cloud Expert, L1 Support`
+- [x] [Ishak Arslan (Turkey)](Resumes): `SecOps Expert, L2 Support`
+- [x] [Murat Tanirkan (Germany)](Resumes): `Senior Cloud Engineer, L2 Support`
+- [x] [Mustafa Cifci (Turkey)](Resumes): `Senior FullStack Software Developer`
 ---
 
-#### 📋 References
-- [x] [Keepnet](http://keepnetlabs.com) `Migrate from Azure to AWS, Cloud Infra Management`
+#### 📋 (Some!) References
+- [x] [Keepnet](http://keepnetlabs.com) `Migrate from Azure to AWS, Cloud Infra Management, Incoming Over 40K Clients`
+- [x] [Wext](http://wext.com) `AWS EKS and Kubernets Projcet, Infra as a Code (gitOps)`
 - [x] [Monotect](https://monotect.com) `Hybris on AWS Project`
-- [x] [WettArena](https://wettarena.com/) `Whole infra setup on AWS, 100 Node VPC and VPN Deploy`
-- [x] [Keepnet](http://keepnetlabs.com) `Azure DevOps Deployment`
+- [x] [WettArena](https://wettarena.com/) `AWS Infra Design and Setup, 100 Node End Tunnels on VPC`
+- [x] [Roksit](http://roksit.com) `Domain DNS History Project, DNS Based URL Filtering with Big Data`
+- [x] [Tubitak Bilgem](http://tubitak.gov.tr) `B3lab OpenSource and Secops Project`
+- [x] [BaşakŞehir Belediyesi](http://basaksehir.bel.tr) `SIEM Integration & Hardening`
+- [x] [Yıldız Holding](http://yildizholding.com.tr) `SIEM Integration`
+- [x] [Harput Holding](http://harputholding.com.tr) `Infra Redesign, Devops Operations, Cloud Migration, Secops Operations`
 ---
 
-#### 🗿 Partners
+#### 🗿 Technology Partners
 - [x] [Monotect](https://monotect.com) `Hybris Integrator`
-- [x] [Supereon](https://supereon.co.uk/) `Networking Company (London)`
+- [x] [Supereon](https://supereon.co.uk/) `Networking Company (United Kingdom)`
+---
 
-----
-`⌘ Last Update : 5 May 2019` Please do not hesitate to contact us. Fill the [contact](https://goo.gl/forms/WNw97mYx4fRonjQl1) form.
+#### 🏠 Address
+- [x] [Head Office (Turkey)](https://grafclouds.com) `Halkali Mrz. Mh. Kucukcekmece - Istanbul`
+- [x] [Branch Office (Germany)](https://grafclouds.com) `Schluchseestraße 67 13469 - Berlin`
+---
 
                         ##         .
                   ## ## ##        ==
@@ -189,4 +214,4 @@ Are you ready to relocate to the cloud without pain and pay less?
              \    \         __/
               \____\_______/
                 Graf Clouds
-
+                 As-Simple
