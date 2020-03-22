@@ -1,5 +1,5 @@
 ## 🌟Graf Clouds Portfolio
-**Graf-Clouds** is an IT Engineering Company, making IT operations simple for **6 years**...
+**Graf-Clouds** is an IT Engineering Company, making IT operations simple for **7 years**...
 
 📱On Call Phones: 
  * `+90 541 831 9252` [Turkey, GMT +3]
@@ -13,7 +13,7 @@ Please do not hesitate to contact us. Fill the [contact](https://goo.gl/forms/WN
   * **[DevOps](#octocat-devops)**
   * **[Site Reliability Engineering](#circus_tent-site-reliability-engineering)**
   * **[SecOps & Cyber Security](#secops--cyber-security)**
-  * **[Training](Trainings.md)**
+  * **[Trainings](Trainings.md)**
     * [Amazon Web Services Solutions Associate](Trainings.md#amazon-web-services-solutions-associate)
     * [Microsoft Azure Essentials](Trainings.md#microsoft-azure-essentials)
     * [Google Cloud Fundamentals](Trainings.md#google-cloud-fundamentals)
@@ -25,22 +25,22 @@ Please do not hesitate to contact us. Fill the [contact](https://goo.gl/forms/WN
   
 📋 **[References](#-some-references)**
 
-Our References and Completed Projects
-
 🗿 **[Partners](#-technology-partners)**
 
-Our Partners
+🏠 **[Address](#-address)**
    
 
 ## What We Do?
 #### ☁️ Cloud Consultancy _(AWS, Azure, Google Cloud, VMware Cloud (VMC), RackSpace, BlueOcean, OVH)_
 Are you ready to relocate to the cloud without pain and pay less? 
-* **Cloud Lift & Shift (Amazon Web Services, Azure, Google Cloud)**
+* **Cloud Lift & Shift (Amazon Web Services, Azure, Google Cloud, VMC@AWS)**
     * Design Cloud Infrastructure (Hybrid + With Different Vendors)
     * Cloud Modeling (IaaS, PaaS, SaaS)
     * Migrate Legacy Applications / Infrastructure to Cloud
-    * Build Cloud Networks, Virtual Networks (VPC, Elastic IP, ALB, ELB)
-    * Build Site-to-Site VPN, IP Design, BGP Anouncements
+    * Build Cloud Site Networks, Transit Gateways, Regions Crossing
+    * Virtual Networks (VPC), Routing and Subnets, IP Design
+    * Ingress Traffic Design with Elastic IP, ALB, ELB, Classic Load Balancers
+    * Build Site-to-Site VPN, On-Prem Cloud Bridges, BGP Anouncements
     * Build Cloud Storage Area (S3, EBS, Azure Blob, EFS), Storage Gateways
     * Backup to Cloud, Disaster Recovery, Avalibity Zones, FailOver Sites
 * **Cloud Optimisations**
@@ -48,12 +48,13 @@ Are you ready to relocate to the cloud without pain and pay less?
     * Performance Analysis, Shrink to Grow
     * Convert On-demand to Reserved Instances, Forecast Follow
     * Spot Management (Instance Bidding)
-    * Resource Analysis, Cost Reduce
+    * Resource Analysis, Cost Cutting
 * **Cloud Automation**
     * Infrastructure as a Code (GitOps)
     * Cloud Automation with Ansible, Chef, Saltstack, Terraform
     * Auto Scale (Scheduled, With Load), Auto Destroy (Cost Reduce), Auto Deploy
     * Auto Recover (Failure Detection, Auto Restart)
+    * Infra Scheduler, Reduce Cloud Reduces on Non-Working Hours
 * **Cloud Monitoring (Uptrends & VictorOps)**
     * Monitor Infrastructure 7/24 with Cloud Tools
     * On Call Management with Bots
@@ -118,6 +119,7 @@ Automation = Power, we are ready to automate all your IT Processes!
     * Health Check to Hypervisors
     * Disaster Recovery (DR to Onperm, DR to Cloud)
     * Data Replication with EMC Products, Recovery Point, Site Recovery Manager
+    * Continous Replication, Carbonite, Rsync, VMware HCX
 * **Microsoft Servers**
     * Active Directory (BPA, Upgrade, Troubleshoot, GPO)
     * Messaging Collaborations (Exchange, Office 365)
@@ -175,7 +177,7 @@ Automation = Power, we are ready to automate all your IT Processes!
 - [x] [Burcu SARIOGLU](Resumes): `Founder`
 - [x] [Ali Ozan Tunc (Dubai)](Resumes): `General Manager`
 - [x] [Serdar Sarioglu (Turkey & Germany)](Resumes/Serdar-Sarioglu.md): `Senior Site Reliability, Security Expert, Cloud Architect`
-- [x] [Ishak Arslan (Turkey)](Resumes): `Senior SecOps Expert, L2 Support`
+- [x] [Ishak Arslan (Turkey)](Resumes/Ishak-Arslan.md): `Senior SecOps Expert, L2 Support`
 - [x] [Canberk Aslan (Turkey)](Resumes/Canberk-Aslan.md): `Senior DevOps Expert, Design & L2 Support`
 - [x] [Fatih Sarioglu (Turkey)](Resumes/Fatih-Sarioglu.md): `Junior Cloud Expert, L1 Support`
 - [x] [Murat Tanirkan (Germany)](Resumes): `Senior Cloud Engineer, L2 Support`
@@ -183,7 +185,6 @@ Automation = Power, we are ready to automate all your IT Processes!
 ---
 
 #### 📋 (Some!) References
-- [x] [Keepnet](http://keepnetlabs.com) `Migrate from Azure to AWS, Cloud Infra Management, Incoming Over 40K Clients`
 - [x] [Wext](http://wext.com) `AWS EKS and Kubernets Projcet, Infra as a Code (gitOps)`
 - [x] [Monotect](https://monotect.com) `Hybris on AWS Project`
 - [x] [WettArena](https://wettarena.com/) `AWS Infra Design and Setup, 100 Node End Tunnels on VPC`
@@ -209,8 +210,9 @@ Automation = Power, we are ready to automate all your IT Processes!
                ## ## ## ## ##    ===
            /"""""""""""""""""\___/ ===
       ~~~ {~~ ~~~~ ~~~ ~~~~ ~~~ ~ /  ===- ~~~
-           \______ o           __/
+           \______ o           __/æ
              \    \         __/
               \____\_______/
                 Graf Clouds
                  As-Simple
+
