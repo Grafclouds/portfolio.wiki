@@ -215,4 +215,3 @@ Automation = Power, we are ready to automate all your IT Processes!
               \____\_______/
                 Graf Clouds
                  As-Simple
-
