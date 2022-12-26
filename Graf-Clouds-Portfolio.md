@@ -4,7 +4,7 @@
 📱 On-Call Phones: 
  * `+90 541 831 9252` [Turkey, GMT +3]
  
-Please do not hesitate to contact us. Fill the [contact](https://goo.gl/forms/WNw97mYx4fRonjQl1) form or email: `info@grafclouds.com`
+Please do not hesitate to contact us. Email: `support@grafclouds.com`
 
 ---
 🚀 **[What We Do?](#what-we-do)**
