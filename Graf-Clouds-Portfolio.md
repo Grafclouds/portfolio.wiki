@@ -1,9 +1,8 @@
 ## 🌟Graf Clouds Portfolio
 **Graf-Clouds** is an IT Engineering Company, making IT operations simple for **7 years**...
 
-📱On Call Phones: 
+📱 On-Call Phones: 
  * `+90 541 831 9252` [Turkey, GMT +3]
- * `+49 176 23703301` [Europe, GMT +1]
  
 Please do not hesitate to contact us. Fill the [contact](https://goo.gl/forms/WNw97mYx4fRonjQl1) form or email: `info@grafclouds.com`
 
